@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f7f9fb;
+}
+.navbar {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+.hero-section {
+    background: linear-gradient(rgba(33,37,41,0.7), rgba(33,37,41,0.7)), url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    color: #fff;
+    min-height: 350px;
+    display: flex;
+    align-items: center;
+}
+.hero-section h1 {
+    font-weight: 700;
+    font-size: 2.5rem;
+    letter-spacing: 1px;
+}
+.hero-section p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+.user-options .btn {
+    min-width: 150px;
+    font-weight: 500;
+    font-size: 1.1rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.user-options .btn:hover {
+    transform: translateY(-3px) scale(1.04);
+    box-shadow: 0 4px 16px rgba(0,0,0,0.12);
+}
+.statistics {
+    background: #fff;
+    border-radius: 16px;
+    margin-top: -60px;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.07);
+    padding: 2.5rem 0 2rem 0;
+}
+.stat-card {
+    background: linear-gradient(135deg, #e3f0ff 0%, #f9f9f9 100%);
+    border-radius: 12px;
+    padding: 1.5rem 2.5rem;
+    min-width: 220px;
+    box-shadow: 0 2px 12px rgba(33,150,243,0.07);
+    text-align: center;
+    margin-bottom: 1rem;
+    transition: box-shadow 0.2s;
+}
+.stat-card:hover {
+    box-shadow: 0 6px 24px rgba(33,150,243,0.13);
+}
+.stat-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #1976d2;
+}
+.stat-label {
+    font-size: 1.1rem;
+    color: #333;
+}
+.faq-section {
+    background: #f7f9fb;
+}
+.accordion-button {
+    font-weight: 500;
+    font-size: 1.1rem;
+    background: #e3f0ff;
+    color: #1976d2;
+    border: none;
+    transition: background 0.2s;
+}
+.accordion-button:not(.collapsed) {
+    background: #1976d2;
+    color: #fff;
+}
+.accordion-item {
+    border-radius: 10px;
+    margin-bottom: 1rem;
+    overflow: hidden;
+    border: none;
+    box-shadow: 0 2px 8px rgba(33,150,243,0.06);
+}
+.accordion-body {
+    background: #fff;
+}
+footer {
+    background: linear-gradient(90deg, #1976d2 0%, #1565c0 100%);
+    font-size: 1rem;
+    letter-spacing: 0.5px;
+}
